@@ -1,0 +1,3 @@
+import {NextResponse} from "next/server";import {DriverService} from "@/services/DriverService";
+export async function GET(){try{return NextResponse.json({data:await new DriverService().getAll()})}catch(e){return NextResponse.json({error:e.message},{status:500})}}
+export async function PATCH(request){try{const{id,action}=await request.json();if(!id||!["approve","reject"].includes(action))return NextResponse.json({error:"Invalid request"},{status:400});const s=new DriverService();return NextResponse.json({data:action==="approve"?await s.approve(id):await s.reject(id)})}catch(e){return NextResponse.json({error:e.message},{status:500})}}

@@ -1,0 +1,23 @@
+# Test Files in Updated v5
+
+- `tests/api/drivers.api.test.js`
+- `tests/api/fare.api.test.js`
+- `tests/api/reports.api.test.js`
+- `tests/components/AdminPortal.test.js`
+- `tests/components/BrandLogo.test.js`
+- `tests/components/StatusBadge.test.js`
+- `tests/mock/complaint.service.mock.test.js`
+- `tests/mock/driver.service.mock.test.js`
+- `tests/mock/passenger.service.mock.test.js`
+- `tests/mock/payment.service.mock.test.js`
+- `tests/mock/ride.service.mock.test.js`
+- `tests/mock/settings.service.mock.test.js`
+- `tests/parameterized/fare.parameterized.test.js`
+- `tests/parameterized/paymentService.parameterized.test.js`
+- `tests/parameterized/report.parameterized.test.js`
+- `tests/unit/adapter.test.js`
+- `tests/unit/facade.test.js`
+- `tests/unit/factory.test.js`
+- `tests/unit/observer.test.js`
+- `tests/unit/singleton.test.js`
+- `tests/unit/strategy.test.js`

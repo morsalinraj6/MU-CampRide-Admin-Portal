@@ -1,0 +1,15 @@
+MU CampRide Admin
+FUNCTIONAL UPDATED VERSION: v6.0.0
+
+Functional buttons/features:
+- Global Search
+- Passenger Search + Filter + Add New + Export CSV
+- Driver Search + Filter + Add New + Approve + Reject + Export CSV
+- Ride Search + Filter + Export CSV
+- Payment Search + Filter + Export CSV
+- Complaint Search + Filter + Resolve + Export CSV
+- Generate Report CSV
+- Save Settings
+- Fare Calculator
+- Dashboard Refresh
+- Supabase Sign Out

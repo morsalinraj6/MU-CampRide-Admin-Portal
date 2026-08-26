@@ -1,0 +1,26 @@
+Production JavaScript files covered/referenced by the test suite:
+
+- app/api/drivers/route.js
+- app/api/fare/route.js
+- app/api/reports/route.js
+- app/layout.js
+- app/page.js
+- components/AdminPortal.js
+- components/BrandLogo.js
+- components/Charts.js
+- components/StatusBadge.js
+- lib/demoData.js
+- lib/patterns/adapter/PaymentAdapter.js
+- lib/patterns/facade/CampRideFacade.js
+- lib/patterns/factory/ReportFactory.js
+- lib/patterns/observer/DashboardObserver.js
+- lib/patterns/singleton/SupabaseSingleton.js
+- lib/patterns/strategy/FareStrategy.js
+- lib/supabaseClient.js
+- services/ComplaintService.js
+- services/DriverService.js
+- services/PassengerService.js
+- services/PaymentService.js
+- services/RideService.js
+- services/SettingsService.js
+- tailwind.config.js
